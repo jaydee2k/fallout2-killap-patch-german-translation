@@ -1,0 +1,20 @@
+{100}{}{Du siehst einen streng dreinschauenden Wachmann von Vaultcity.}
+{101}{}{Du siehst einen gemein aussehenden Wachmann.}
+{102}{}{Los, du hast doch sicher was zu tun.}
+{103}{}{Wird Zeit, daß du verschwindest.}
+{104}{}{Mir paßt deine Visage nicht.}
+{105}{}{Kümmer dich um deinen eigenen Mist.}
+{106}{}{Hallo Bürger.}
+{107}{}{Sei gegrüßt, Bürger.}
+{108}{}{Viel zu tun, Bürger?}
+{109}{}{Nach dir, Bürger.}
+{110}{}{Hallo, Reisender.}
+{111}{}{Geh deinen Geschäften nach, Outsider.}
+{112}{}{Kein Herumlungern.}
+{113}{}{Rede mit Wallace, wenn Du in die Stadt willst.}
+# Begin Seraph's Code
+{114}{}{Nichts zu berichten, Captain.}
+{115}{}{Halte weiter ausschau, Captain.}
+{116}{}{Vault City regiert, Captain.}
+{117}{}{Guten Tag, Captain.}
+# End Seraph's Code

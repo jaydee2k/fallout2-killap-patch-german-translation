@@ -1,0 +1,1 @@
+{100}{}{Du hast die Minengemeinschaft von Redding betreten.}

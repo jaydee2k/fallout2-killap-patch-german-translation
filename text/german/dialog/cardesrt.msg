@@ -1,0 +1,1 @@
+{100}{}{Dein Wagen hat kein Benzin mehr. Hoffentlich hast du noch etwas dabei.}

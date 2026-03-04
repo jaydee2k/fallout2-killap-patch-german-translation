@@ -1,0 +1,5 @@
+1:Die Vernichtung von Vault City wurde bald zu einer Legende.
+2:An einem Tag noch war es eine blühende Gemeinschaft und am Anderen Lagen Ihre Einwohner tot in den Straßen.
+3:Es schien, als hätten Banditen die Stadt geplündert, doch es wurden keine Leichen der Angreifer gefunden.
+4:Alle Technologie wurde aus Ihrer Vault geplündert und Flüchtlinge aus Gecko zocken bald durch die zerstörten Mauern Ihrer Stadt.
+5:In wenigen Monaten hatten Sie die Stadt wieder aufgebaut und viele der durch die Raider zerstörten Systeme wieder in Gang gebracht.
